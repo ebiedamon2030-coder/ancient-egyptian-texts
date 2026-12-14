@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مكتبة النصوص المصرية القديمة | Ancient Egyptian Texts</title>
+<meta name="description" content="مكتبة رقمية تضم 21 نصاً مصرياً قديماً: أدب ونقوش وسير ذاتية ووثائق ملكية، مرتبطة بملفات PDF الأصلية.">
+<meta property="og:title" content="Ancient Egyptian Texts — مكتبة النصوص المصرية القديمة">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#library">انتقل إلى المكتبة</a>
+<header class="top"><a class="brand" href="#top">ANCIENT EGYPTIAN TEXTS</a>
+<nav aria-label="التنقل"><a href="#library">المكتبة</a><a href="#featured">المميزة</a><a href="#references">المراجع</a><a href="#about">نبذة</a></nav></header>
+
+<main id="top">
+<section class="hero">
+<div class="hero-in">
+<h1 lang="en" dir="ltr">ANCIENT EGYPTIAN TEXTS</h1>
+<p class="h-ar">مكتبة النصوص المصرية القديمة</p>
+<p class="lead">رحلة معرفية لاستكشاف الأدب والوثائق والنقوش المصرية القديمة من خلال النصوص الأصلية وقراءاتها الصوتية وترجماتها الإنجليزية والدراسات العلمية المرتبطة بها.</p>
+<div class="cta"><a class="btn gold" href="#library">استكشف النصوص</a><a class="btn" href="#library" id="browse">تصفح المكتبة</a><a class="btn" href="#references">المصادر والمراجع</a></div>
+<p class="count"><b id="total">21</b> نصاً · <b id="catcount">7</b> تصنيفات</p>
+</div></section>
+
+<div id="listView">
+<section id="library" class="wrap">
+<h2>المكتبة</h2>
+<div class="tools">
+<label class="sr" for="q">بحث</label>
+<input id="q" type="search" placeholder="ابحث باسم النص أو الملك أو الشخصية أو الكلمة المفتاحية…" autocomplete="off">
+<label class="sr" for="period">العصر</label><select id="period"><option value="">كل العصور</option></select>
+<label class="sr" for="type">النوع</label><select id="type"><option value="">كل الأنواع</option></select>
+<button id="favOnly" class="chip" aria-pressed="false">★ المفضلة <span id="favN">0</span></button>
+</div>
+<div id="chips" class="chips" role="group" aria-label="التصنيفات"></div>
+<p id="status" class="status" aria-live="polite"></p>
+<div id="grid" class="grid"></div>
+</section>
+
+<section id="featured" class="wrap"><h2>نصوص مميزة</h2><div id="featGrid" class="grid"></div></section>
+<section id="latest" class="wrap"><h2>الإضافات الأولى</h2><p class="note">هذا هو الإصدار الأول من المكتبة؛ لا توجد تحديثات سابقة. تُعرض هنا آخر خمسة سجلات في ملف البيانات.</p><div id="latGrid" class="grid"></div></section>
+
+<div class="band" role="img" aria-label="مقطع من بردية بالخط الهيراطيقي"></div>
+<section id="references" class="wrap">
+<h2>المكتبة المرجعية والمصادر الأكاديمية</h2>
+<div class="refs" id="refList"></div>
+<p class="note">لم تُدرج بيانات نشر أو روابط غير متحقق منها.</p>
+<div class="source"><h3>المصدر الرئيسي للمكتبة والنصوص الإضافية</h3><a href="http://tinyurl.com/3t5hn8ne" target="_blank" rel="noopener">http://tinyurl.com/3t5hn8ne</a></div>
+</section>
+
+<section id="about" class="wrap"><h2>نبذة عن المكتبة</h2><div class="about"><img src="assets/reading-room.jpg" alt="قارئة تطالع كتباً مصرياتية في قاعة مكتبة" loading="lazy" width="1080" height="785"><p>تنظّم هذه المنصة روابط 21 نصاً مصرياً قديماً في تصنيفات قابلة للبحث. التصنيفات تنظيمية مقترحة وليست أحكاماً نهائية، وقد يظهر النص في أكثر من تصنيف مع سجل واحد في قاعدة البيانات. لا تستضيف المنصة ملفات PDF؛ كل ملف يُفتح من مصدره الأصلي.</p></div></section>
+</div>
+
+<section id="detail" class="wrap" hidden></section>
+</main>
+
+<footer><p>جميع الملفات والمواد مرتبطة بمصادرها الأصلية ولا تستضيفها المنصة، وحقوقها لأصحابها. تُراجع شروط الاستخدام عند المصدر.</p><p lang="en" dir="ltr">Ancient Egyptian Texts · Links only, no hosted content.</p></footer>
+<div id="toast" class="toast" role="status"></div>
+<script src="data/texts.js"></script>
+<script src="js/app.js"></script>
+</body></html>
